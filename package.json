@@ -75,6 +75,6 @@
     "typedoc-plugin-extras": "^4.0.1",
     "typescript": "^6.0.3",
     "webpack": "^5.107.2",
-    "webpack-cli": "^7.0.3"
+    "webpack-cli": "^8.0.0"
   }
 }
